@@ -1,0 +1,4 @@
+from .PersonBeitrag import PersonBeitrag
+from .ProjektKooperationseinrichtung import ProjektKooperationseinrichtung
+from .ProjektPerson import ProjektPerson
+from .ProjektSDG import ProjektSDG
